@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Đặt tour | VietTravel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/datTour.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="index.html">VietTravel</a>
+        <nav class="nav" aria-label="Điều hướng chính">
+          <a href="index.html">Trang chủ</a><a href="tours.html">Các tour</a><a href="chiTietTour.html">Chi tiết tour</a
+          ><a href="datTour.html" class="active" aria-current="page">Đăng kí tour</a><a href="lienHe.html">Liên hệ</a>
+          <div class="dd">
+            <button type="button" aria-haspopup="true">Khám phá thêm</button>
+            <div class="dd-menu">
+              <a href="camNang.html">Cẩm nang du lịch</a><a href="uuDai.html">Ưu đãi</a><a href="faq.html">Câu hỏi thường gặp</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <div class="hero small">
+      <div class="wrap">
+        <h1>Đặt tour</h1>
+        <p>Điền thông tin, chúng tôi gọi xác nhận trong 2 giờ làm việc.</p>
+      </div>
+    </div>
+    <section>
+      <div class="wrap">
+        <div class="layout">
+          <aside class="side">
+            <div class="feature">
+              <h3>Gói trọn gói</h3>
+              <p>Vé, khách sạn, xe và hướng dẫn viên nằm trong một giá.</p>
+            </div>
+            <div class="feature">
+              <h3>Lịch trình linh hoạt</h3>
+              <p>Đổi điểm tham quan theo nhu cầu của nhóm bạn.</p>
+            </div>
+            <div class="feature">
+              <h3>Hỗ trợ 24/7</h3>
+              <p>Tổng đài luôn sẵn sàng trong suốt chuyến đi.</p>
+            </div>
+            <div class="feature">
+              <h3>Ưu đãi nhóm</h3>
+              <p>Giảm đến 15% cho đoàn từ 10 người.</p>
+            </div>
+          </aside>
+          <form class="panel" action="#" method="post">
+            <h3>Thông tin đặt tour</h3>
+            <div class="form-grid">
+              <div class="field"><label for="hn">Họ tên</label><input id="hn" required placeholder="Nguyễn Văn A" /></div>
+              <div class="field">
+                <label for="sdt">Số điện thoại</label><input id="sdt" type="tel" required pattern="[0-9 +]{9,13}" placeholder="0905 123 456" />
+              </div>
+              <div class="field"><label for="em">Email</label><input id="em" type="email" required placeholder="email@gmail.com" /></div>
+              <div class="field">
+                <label for="ct">Chọn tour</label
+                ><select id="ct">
+                  <option value="0">Vịnh Hạ Long - 3.990.000đ</option>
+                  <option value="1">Đà Nẵng - Hội An - 5.490.000đ</option>
+                  <option value="2">Đảo Phú Quốc - 4.790.000đ</option>
+                  <option value="3">Sa Pa - Fansipan - 3.290.000đ</option>
+                </select>
+              </div>
+              <div class="field"><label for="ng">Ngày khởi hành</label><input id="ng" type="date" required /></div>
+              <div class="field"><label for="sn">Số người</label><input id="sn" type="number" min="1" max="50" value="2" required /></div>
+              <div class="field full">
+                <span class="legend">Phương thức thanh toán</span>
+                <div class="radios">
+                  <label><input type="radio" name="pt" checked /> Chuyển khoản ngân hàng</label
+                  ><label><input type="radio" name="pt" /> Thanh toán tại văn phòng</label>
+                </div>
+              </div>
+              <div class="field full">
+                <label for="gc">Ghi chú</label><textarea id="gc" placeholder="Yêu cầu đặc biệt: ăn chay, phòng đôi..."></textarea>
+              </div>
+              <div class="field full">
+                <label class="check"><input type="checkbox" required /> Tôi đồng ý với điều khoản đặt tour</label>
+              </div>
+            </div>
+            <div class="actions"><button class="btn" type="submit">Gửi đăng kí</button><button class="btn ghost" type="reset">Nhập lại</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <h4>VietTravel</h4>
+            <p class="about-f">Chuyên tour du lịch trong nước uy tín, khởi hành hàng tuần.</p>
+            <ul>
+              <li>Hotline: 1900 1234 - 0905 123 456</li>
+              <li>Email: info@viettravel.vn</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Khám phá</h4>
+            <ul>
+              <li>Tour miền Bắc</li>
+              <li>Tour miền Trung</li>
+              <li>Tour miền Nam</li>
+              <li>Cẩm nang du lịch</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Hỗ trợ khách hàng</h4>
+            <ul>
+              <li><a href="faq.html">Hướng dẫn đặt tour</a></li>
+              <li><a href="faq.html">Chính sách hoàn huỷ</a></li>
+              <li><a href="uuDai.html">Ưu đãi hiện có</a></li>
+              <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copy">© 2026 VietTravel - Du lịch trong và ngoài nước</p>
+      </div>
+    </footer>
+  </body>
+</html>

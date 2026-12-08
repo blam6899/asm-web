@@ -1,0 +1,367 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1E293B;
+  background: #fff;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #CCFBF1;
+}
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 12px 0;
+}
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0F766E;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.nav > a {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 14px;
+  margin-right: 8px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.nav > a:hover {
+  background: #F0FDF9;
+  border-color: #14B8A6;
+}
+.nav > a.active {
+  background: #0F766E;
+  border-color: #0F766E;
+  color: #fff;
+}
+.dd {
+  position: relative;
+}
+.dd button {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.dd button:hover {
+  background: #F0FDF9;
+  border-color: #14B8A6;
+}
+.dd-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  padding: 6px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  z-index: 30;
+}
+.dd:hover .dd-menu {
+  display: block;
+}
+.dd-menu a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+.dd-menu a:hover {
+  background: #F0FDF9;
+  color: #0F766E;
+}
+
+/* Hero */
+.hero {
+  background: #0D9488;
+  color: #fff;
+}
+.hero.small .wrap {
+  padding: 44px 0 56px;
+}
+.hero h1 {
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+.hero p {
+  margin-top: 14px;
+  max-width: 560px;
+  color: #E6FAF4;
+  font-size: 1.05rem;
+}
+
+/* Section */
+section {
+  padding: 56px 0;
+}
+.sec-title {
+  font-size: 1.65rem;
+  margin-bottom: 6px;
+  color: #0F172A;
+}
+.sec-sub {
+  color: #475569;
+  margin-bottom: 28px;
+  max-width: 620px;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.side {
+  width: 25%;
+}
+.panel {
+  width: 71%;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #CCFBF1;
+  border-radius: 10px;
+}
+.panel h3 {
+  font-size: 1.4rem;
+  color: #0F172A;
+  margin-bottom: 14px;
+}
+
+/* Feature */
+.feature {
+  padding: 22px;
+  margin-bottom: 14px;
+  background: #fff;
+  border: 1px solid #CCFBF1;
+  border-left: 5px solid #14B8A6;
+  border-radius: 10px;
+}
+.feature h3 {
+  font-size: 1.02rem;
+  color: #0F766E;
+  margin-bottom: 4px;
+}
+.feature p {
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+/* Form */
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 14px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  width: 48%;
+}
+.field.full {
+  width: 100%;
+}
+label,
+.legend {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #0F766E;
+  margin-bottom: 5px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #14B8A6;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-family: inherit;
+  font-size: 1rem;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #14B8A6;
+}
+textarea {
+  min-height: 110px;
+}
+.radios {
+  display: flex;
+  flex-wrap: wrap;
+}
+.radios label,
+.check {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  margin-bottom: 0;
+  font-weight: 400;
+  color: #1E293B;
+}
+.radios input,
+.check input {
+  width: auto;
+  margin-right: 8px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.actions .btn {
+  margin-right: 12px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 2px solid #0F766E;
+  border-radius: 8px;
+  background: #0F766E;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #0F172A;
+  border-color: #0F172A;
+}
+.btn.ghost {
+  background: transparent;
+  color: #0F766E;
+}
+.btn.ghost:hover {
+  background: #E6FAF4;
+}
+.btn.block {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+/* Footer */
+.site-footer {
+  background: #0F172A;
+  color: #E6FAF4;
+  padding: 44px 0 20px;
+}
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.foot > div {
+  width: 31%;
+  margin-bottom: 20px;
+}
+.foot p,
+.foot li {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+.about-f {
+  max-width: 300px;
+}
+.site-footer h4 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.copy {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid #0F766E;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .side {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .panel {
+    width: 100%;
+  }
+}
+@media (max-width: 560px) {
+  .field {
+    width: 100%;
+  }
+  .foot > div {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  section {
+    padding: 40px 0;
+  }
+}
+
+/* Action & accent overrides */
+.btn { border-color: #0D9488; background: #0D9488; color: #FFFFFF; }
+.btn:hover { background: #0F766E; border-color: #0F766E; }
+.nav > a.active, .dd-menu a.active { background: #0D9488; border-color: #0D9488; color: #FFFFFF; }
+.site-footer { background: #0F766E; color: #E6FAF4; }
+.copy { border-top-color: #14B8A6; }
+.nav > a.active:hover, .dd-menu a.active:hover { background: #0F766E; border-color: #0F766E; }

@@ -1,0 +1,352 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1E293B;
+  background: #fff;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #CCFBF1;
+}
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 12px 0;
+}
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0F766E;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.nav > a {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 14px;
+  margin-right: 8px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.nav > a:hover {
+  background: #F0FDF9;
+  border-color: #14B8A6;
+}
+.nav > a.active {
+  background: #0F766E;
+  border-color: #0F766E;
+  color: #fff;
+}
+.dd {
+  position: relative;
+}
+.dd button {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.dd button:hover {
+  background: #F0FDF9;
+  border-color: #14B8A6;
+}
+.dd-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  padding: 6px;
+  border: 1px solid #CCFBF1;
+  border-radius: 8px;
+  background: #fff;
+  z-index: 30;
+}
+.dd:hover .dd-menu {
+  display: block;
+}
+.dd-menu a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+.dd-menu a:hover {
+  background: #F0FDF9;
+  color: #0F766E;
+}
+
+/* Hero */
+.hero {
+  background: #0D9488;
+  color: #fff;
+}
+.hero.small .wrap {
+  padding: 44px 0 56px;
+}
+.hero h1 {
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+.hero p {
+  margin-top: 14px;
+  max-width: 560px;
+  color: #E6FAF4;
+  font-size: 1.05rem;
+}
+
+/* Section */
+section {
+  padding: 56px 0;
+}
+.sec-title {
+  font-size: 1.65rem;
+  margin-bottom: 6px;
+  color: #0F172A;
+}
+.sec-sub {
+  color: #475569;
+  margin-bottom: 28px;
+  max-width: 620px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 2px solid #0F766E;
+  border-radius: 8px;
+  background: #0F766E;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #0F172A;
+  border-color: #0F172A;
+}
+
+/* Tour photos */
+.tour-photo {
+  margin: 0 0 12px;
+  border: 1px solid #CCFBF1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #F0FDF9;
+}
+.tour-photo img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+.tour-photo.main img {
+  aspect-ratio: 4 / 3;
+}
+.ph {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #0F766E;
+}
+.ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.ph::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 55%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+  pointer-events: none;
+}
+.ph span {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  z-index: 1;
+  color: #fff;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Tour detail */
+.tour-detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 24px;
+  margin-bottom: 24px;
+  background: #fff;
+  border: 1px solid #CCFBF1;
+  border-radius: 10px;
+}
+.tour-detail > div {
+  width: 48%;
+}
+.tour-detail h3 {
+  font-size: 1.4rem;
+  color: #0F172A;
+  margin-bottom: 6px;
+}
+.meta {
+  color: #475569;
+  font-size: 0.92rem;
+  margin: 4px 0 14px;
+}
+.tour-detail table {
+  margin-bottom: 14px;
+}
+.tour-detail td:first-child {
+  width: 80px;
+  white-space: nowrap;
+}
+.price-line {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0F766E;
+  margin: 14px 0 12px;
+}
+.price-line small {
+  font-weight: 400;
+  color: #475569;
+  font-size: 0.85rem;
+}
+
+/* Table */
+.table-wrap {
+  overflow: auto;
+  border: 1px solid #CCFBF1;
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #CCFBF1;
+}
+thead th {
+  background: #0F766E;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Footer */
+.site-footer {
+  background: #0F172A;
+  color: #E6FAF4;
+  padding: 44px 0 20px;
+}
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.foot > div {
+  width: 31%;
+  margin-bottom: 20px;
+}
+.foot p,
+.foot li {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+.about-f {
+  max-width: 300px;
+}
+.site-footer h4 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.copy {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid #0F766E;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .tour-detail > div {
+    width: 100%;
+  }
+  .tour-detail > div + div {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 560px) {
+  .foot > div {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  section {
+    padding: 40px 0;
+  }
+}
+
+/* Action & accent overrides */
+.btn { border-color: #0D9488; background: #0D9488; color: #FFFFFF; }
+.btn:hover { background: #0F766E; border-color: #0F766E; }
+.nav > a.active, .dd-menu a.active { background: #0D9488; border-color: #0D9488; color: #FFFFFF; }
+.site-footer { background: #0F766E; color: #E6FAF4; }
+.copy { border-top-color: #14B8A6; }
+.nav > a.active:hover, .dd-menu a.active:hover { background: #0F766E; border-color: #0F766E; }
